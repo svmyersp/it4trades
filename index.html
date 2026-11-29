@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Designed by Sebastian Valentino @ IT4Trades in collaboration with KHC Group">
+  <title>IT4Trades | Practical IT Support for Trades &amp; Construction</title>
+  <meta name="description" content="Practical IT support and consultancy for tradespeople, sole traders and construction businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="IT4Trades home"></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="services.html">Services</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html" class="btn btn-primary nav-cta">Get IT Help</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">IT support for trades &amp; construction businesses</span>
+        <h1>Building Your IT, <span>Brick by Brick.</span></h1>
+        <p>Reliable, straightforward IT support and consultancy for tradespeople, sole traders and construction businesses. Less jargon. Less frustration. More time to focus on the job.</p>
+        <div class="btn-row">
+          <a href="services.html" class="btn btn-primary">Explore Our Services</a>
+          <a href="contact.html" class="btn btn-outline">Talk to Sebastian</a>
+        </div>
+      </div>
+      <div class="card" aria-label="Digital foundation diagram">
+        <p class="eyebrow">Digital Foundation</p>
+        <svg viewBox="0 0 400 260" role="img" aria-label="Diagram of connected IT nodes, with Devices highlighted">
+          <g stroke="#8FB3D9" stroke-width="2" fill="none">
+            <line x1="200" y1="130" x2="80" y2="50"/>
+            <line x1="200" y1="130" x2="320" y2="50"/>
+            <line x1="200" y1="130" x2="80" y2="210"/>
+            <line x1="200" y1="130" x2="320" y2="210"/>
+          </g>
+          <rect x="160" y="105" width="80" height="50" rx="4" fill="#B5493A"/>
+          <text x="200" y="135" fill="#fff" font-size="14" text-anchor="middle" font-family="Space Grotesk">Devices</text>
+          <rect x="30" y="30" width="100" height="40" rx="4" fill="#F4F7FA" stroke="#2B3335"/>
+          <text x="80" y="55" font-size="13" text-anchor="middle" fill="#2B3335">Connectivity</text>
+          <rect x="270" y="30" width="100" height="40" rx="4" fill="#F4F7FA" stroke="#2B3335"/>
+          <text x="320" y="55" font-size="13" text-anchor="middle" fill="#2B3335">Office</text>
+          <rect x="30" y="190" width="100" height="40" rx="4" fill="#F4F7FA" stroke="#2B3335"/>
+          <text x="80" y="215" font-size="13" text-anchor="middle" fill="#2B3335">Security</text>
+          <rect x="270" y="190" width="100" height="40" rx="4" fill="#F4F7FA" stroke="#2B3335"/>
+          <text x="320" y="215" font-size="13" text-anchor="middle" fill="#2B3335">Support</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container two-col">
+      <div>
+        <span class="eyebrow">The real problem</span>
+        <h2>Your Tools Should Help You Work, <span>Not Hold You Back.</span></h2>
+        <p>A laptop that freezes before a quote goes out, an email that never reaches the client, a printer that fails at the worst moment. Small technology problems quietly eat into the working day.</p>
+        <p>Practical IT support keeps the basics running so you can get on with the job.</p>
+        <div class="pill-group">
+          <button type="button" id="btn-interrupted" class="pill pill-button" aria-pressed="true" aria-controls="working-day">A Day Interrupted</button>
+          <button type="button" id="btn-flowing" class="pill pill-button" aria-pressed="false" aria-controls="working-day">A Day That Flows</button>
+        </div>
+      </div>
+      <div class="card working-card" id="working-day" data-state="interrupted">
+        <p class="eyebrow">Working day</p>
+        <p class="state-interrupted"><strong>Laptop stalling before quotes</strong> &mdash; <span class="status">Blocked</span></p>
+        <p class="state-interrupted"><strong>Email not reaching client</strong> &mdash; <span class="status">Delayed</span></p>
+        <p class="state-interrupted"><strong>Files scattered across devices</strong> &mdash; <span class="status">Last time</span></p>
+        <p class="state-interrupted"><strong>Software accounts confusing</strong> &mdash; <span class="status">Friction</span></p>
+        <p class="state-interrupted"><strong>Wi-Fi interrupting the morning</strong> &mdash; <span class="status">Dropped</span></p>
+        <p class="state-flowing" hidden><strong>Laptop stalling before quotes</strong> &mdash; <span class="status">Fixed, same day</span></p>
+        <p class="state-flowing" hidden><strong>Email not reaching client</strong> &mdash; <span class="status">Delivering</span></p>
+        <p class="state-flowing" hidden><strong>Files scattered across devices</strong> &mdash; <span class="status">Shared folder</span></p>
+        <p class="state-flowing" hidden><strong>Software accounts confusing</strong> &mdash; <span class="status">Set up</span></p>
+        <p class="state-flowing" hidden><strong>Wi-Fi interrupting the morning</strong> &mdash; <span class="status">Stable</span></p>
+        <p class="working-summary"><em id="working-day-summary">Practical IT support will not invent a perfect day, but it will remove the most common interruptions.</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:1rem;">
+        <div>
+          <span class="eyebrow">Services</span>
+          <h2>Support That Fits <span>Your Working Day.</span></h2>
+        </div>
+        <a href="services.html" class="btn btn-outline">View All Services</a>
+      </div>
+      <div class="card" style="padding:0 1.5rem;">
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="true" aria-controls="svc1">Everyday IT Support <span>&minus;</span></button></h3>
+          <div class="accordion-panel" id="svc1" role="region">
+            <p>Quick, practical help for the problems that stop work: slow devices, login problems, printers that won't print and everyday questions you don't have time to research. Most issues are small, but left alone they add up to lost hours each week.</p>
+            <ul>
+              <li><strong>Common challenge:</strong> small problems that block the day and feel urgent, but don't have an obvious fix.</li>
+              <li><strong>Why it matters:</strong> every hour lost to a frozen laptop or a stuck printer is an hour not spent on paid work.</li>
+              <li><strong>How support helps:</strong> diagnosing the problem in plain language, fixing it properly, and explaining what happened so it's less likely to recur.</li>
+            </ul>
+            <a href="contact.html">Discuss this with Sebastian</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="svc2">Microsoft 365 &amp; Business Tools <span>+</span></button></h3>
+          <div class="accordion-panel" id="svc2" role="region" hidden>
+            <p>Email, files, calendars and shared tools set up so the office, the site and the van stay in step. When everything is organised properly, the right person gets the right document at the right time.</p>
+            <ul>
+              <li><strong>Common challenge:</strong> emails that don't arrive, files saved on the wrong laptop and calendars that no one else can see.</li>
+              <li><strong>Why it matters:</strong> clients and suppliers notice when communication breaks down, and it reflects on your business.</li>
+              <li><strong>How support helps:</strong> setting up mailboxes, shared folders and simple access rules, and showing you how to use them without needing a manual.</li>
+            </ul>
+            <a href="contact.html">Discuss this with Sebastian</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="svc3">Devices &amp; Workplace Setup <span>+</span></button></h3>
+          <div class="accordion-panel" id="svc3" role="region" hidden>
+            <p>New laptops, tablets and phones prepared properly before they reach the job: accounts created, essential software installed and basic security switched on. A device that's ready on day one means no lost working days.</p>
+            <ul>
+              <li><strong>Common challenge:</strong> new equipment that takes days to become usable, or is set up differently from one machine to the next.</li>
+              <li><strong>Why it matters:</strong> when you hire someone or replace kit, you want it working straight away, not spend a week troubleshooting.</li>
+              <li><strong>How support helps:</strong> preparing each device to a consistent standard, setting up accounts correctly, and handing over working equipment with a short explanation of how it all fits together.</li>
+            </ul>
+            <a href="contact.html">Discuss this with Sebastian</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="svc4">Connectivity &amp; Practical IT <span>+</span></button></h3>
+          <div class="accordion-panel" id="svc4" role="region" hidden>
+            <p>Reliable Wi-Fi and internet connections for the office, the yard or the site office, explained in plain terms. Good connectivity keeps quotes, invoices and customer calls moving.</p>
+            <ul>
+              <li><strong>Common challenge:</strong> Wi-Fi that drops at the worst moment, or a connection that's fine in the office but patchy elsewhere.</li>
+              <li><strong>Why it matters:</strong> a dropped connection can stop a quote going out or a payment being taken.</li>
+              <li><strong>How support helps:</strong> checking your current set-up, identifying the weak spot, and suggesting practical fixes that fit your budget and building.</li>
+            </ul>
+            <a href="contact.html">Discuss this with Sebastian</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="svc5">Security &amp; Data Protection Basics <span>+</span></button></h3>
+          <div class="accordion-panel" id="svc5" role="region" hidden>
+            <p>Sensible protection for your accounts, devices and customer information, without the jargon or enterprise-level complexity. These are the everyday steps that stop most problems before they start.</p>
+            <ul>
+              <li><strong>Common challenge:</strong> weak passwords, shared logins, and customer data scattered across devices and inboxes.</li>
+              <li><strong>Why it matters:</strong> customer details and payment information need protecting, and a single breach can cost you clients and money.</li>
+              <li><strong>How support helps:</strong> setting up stronger account protection, securing devices, and advising on sensible backup and data handling.</li>
+            </ul>
+            <a href="contact.html">Discuss this with Sebastian</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="svc6">Technology Advice &amp; Improvement <span>+</span></button></h3>
+          <div class="accordion-panel" id="svc6" role="region" hidden>
+            <p>Honest advice on what to change, what to keep and what to improve next. Not every problem needs new kit or a new system, and good advice helps you spend money where it actually makes a difference.</p>
+            <ul>
+              <li><strong>Common challenge:</strong> not knowing whether to repair, replace or upgrade, or being pushed towards expensive options you don't need.</li>
+              <li><strong>Why it matters:</strong> the wrong purchase costs time and money, and the wrong system can slow your business down.</li>
+              <li><strong>How support helps:</strong> explaining the options in plain language, agreeing priorities with you, and setting out clear next steps.</li>
+            </ul>
+            <a href="contact.html">Discuss this with Sebastian</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-dark">
+    <div class="container">
+      <span class="eyebrow" style="color:#8FB3D9">Digital foundations</span>
+      <h2>Good Businesses Need <span style="color:#B5493A">Strong Digital Foundations.</span></h2>
+      <p>Each layer depends on the one below it: reliable devices, connectivity, business software, security practices and, finally, ongoing support.</p>
+      <p style="color:#8FB3D9;font-weight:600">Build It Properly. Keep It Working.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow">Who we help</span>
+      <h2>IT Support That Understands <span>How You Actually Work.</span></h2>
+      <div class="tab-list" role="tablist" aria-label="Trades">
+        <button class="tab-btn" role="tab" id="t1" aria-controls="p1" aria-selected="true" tabindex="0">Sole Traders</button>
+        <button class="tab-btn" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Small Construction Firms</button>
+        <button class="tab-btn" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Electrical Contractors</button>
+        <button class="tab-btn" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Plumbing &amp; Heating</button>
+        <button class="tab-btn" role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Building &amp; Renovation</button>
+        <button class="tab-btn" role="tab" id="t6" aria-controls="p6" aria-selected="false" tabindex="-1">Groundwork Companies</button>
+      </div>
+      <div class="tab-panel card" role="tabpanel" id="p1" aria-labelledby="t1">
+        <h3>You shouldn't need your own IT department.</h3>
+        <p>Running a business on your own means you're the sales team, the admin department and the person who fixes the printer. Your IT should support that, not add another job to the list. We keep the essentials working so you can focus on the work that pays.</p>
+        <ul class="checklist">
+          <li>Quotes, invoices and job photos kept in one place</li>
+          <li>Phone and laptop that work together on the job</li>
+          <li>Backups so a broken laptop doesn't lose a month of work</li>
+          <li>Clear, jargon-free answers when something breaks</li>
+          <li>Support that fits a one-person business</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      </div>
+      <div class="tab-panel card" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <h3>Shared files and clear access for every site team.</h3>
+        <p>Once a firm has office staff, site managers and workers using phones on site, information tends to end up in five different places. We set up shared folders, sensible access rules and a simple way for everyone to find the latest drawing or job sheet.</p>
+        <ul class="checklist">
+          <li>Shared folders that the whole team can find</li>
+          <li>Access for site managers, office staff and subcontractors</li>
+          <li>Mobile set-up for phones and tablets used on site</li>
+          <li>Quotes and invoices stored with the job they belong to</li>
+          <li>Backups of job records and customer details</li>
+          <li>Simple rules for who can see and change what</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      </div>
+      <div class="tab-panel card" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+        <h3>Reliable devices for certificates, testing and paperwork.</h3>
+        <p>Electrical work creates a lot of paperwork: test results, certificates, quotes and customer details. We help keep those records secure, backed up and easy to find, whether you're on a job or back at the van.</p>
+        <ul class="checklist">
+          <li>Test results and certificates stored safely and backed up</li>
+          <li>Tablets and laptops that work on site</li>
+          <li>Quotes and invoices kept with the job records</li>
+          <li>Customer details protected and easy to retrieve</li>
+          <li>Shared access so the office sees the same job records as the van</li>
+          <li>A diary that shows the day's jobs on every device</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      </div>
+      <div class="tab-panel card" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+        <h3>Scheduling and quoting that keeps up with callouts.</h3>
+        <p>Callouts come in at all hours, and a missed call or a slow quote can cost you the job. We set up the phones, devices and booking tools you rely on so they work on the van, in the loft and at the customer's door.</p>
+        <ul class="checklist">
+          <li>Booking and diary tools that sync across your devices</li>
+          <li>Quotes you can send from your phone</li>
+          <li>Phones and tablets set up for use on the road</li>
+          <li>Shared job details so the office and the van stay in step</li>
+          <li>Connectivity that holds up at callouts in weak-signal areas</li>
+          <li>Backups for the customer details you can't afford to lose</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      </div>
+      <div class="tab-panel card" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+        <h3>Keeping projects, drawings and sign-offs in step.</h3>
+        <p>Renovation jobs involve plans, photos, supplier emails and sign-offs spread across several people and sites. We help keep everything organised so the right version is always where the team expects it to be.</p>
+        <ul class="checklist">
+          <li>Project folders organised by job and stage</li>
+          <li>Drawings and photos available on site, not just at the desk</li>
+          <li>Sign-off records and quotes kept with each project</li>
+          <li>Access for clients, subcontractors and your own team</li>
+          <li>Backups of project files and customer records</li>
+          <li>A shared diary for site visits and deliveries</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      </div>
+      <div class="tab-panel card" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
+        <h3>Dependable connectivity for remote and temporary sites.</h3>
+        <p>Groundwork sites often have weak signal, temporary power and kit that gets moved every few weeks. We help you get connected quickly, keep equipment working between sites and plan for the times when the connection drops.</p>
+        <ul class="checklist">
+          <li>Connectivity options for sites with weak signal</li>
+          <li>Set-up for portable kit that moves between jobs</li>
+          <li>Job records and photos that sync when signal returns</li>
+          <li>Backup plans for when the connection drops</li>
+          <li>Access rules so subcontractors only see their own jobs</li>
+          <li>Advice on equipment that can handle site conditions</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container">
+      <span class="eyebrow">How it works</span>
+      <h2>Straightforward Help. <span>Without the Complications.</span></h2>
+      <div class="split-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+        <div class="card"><p class="step-num">01</p><h3>Tell Us What's Going On</h3><p>Describe the problem in your own words.</p></div>
+        <div class="card"><p class="step-num">02</p><h3>Find a Practical Way Forward</h3><p>Agree a simple, sensible next step.</p></div>
+        <div class="card"><p class="step-num">03</p><h3>Get Back to Work</h3><p>Back to the job, with the issue sorted.</p></div>
+      </div>
+      <div class="btn-row"><a href="contact.html" class="btn btn-primary">Start a Conversation</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow">FAQ</span>
+      <h2>Clear Answers for <span>Practical Questions.</span></h2>
+      <div class="card" style="padding:0 1.5rem;">
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="f1">Is IT4Trades just for larger companies?<span>+</span></button></h3>
+          <div class="accordion-panel" id="f1" role="region" hidden><p>No. It is designed for sole traders and small businesses, and support scales with what you need.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="f2">Can I ask for help with a single IT problem?<span>+</span></button></h3>
+          <div class="accordion-panel" id="f2" role="region" hidden><p>Yes. You can get help with one problem without signing up for anything ongoing.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="f3">Do I need a monthly contract?<span>+</span></button></h3>
+          <div class="accordion-panel" id="f3" role="region" hidden><p>No. One-off help is available, and ongoing support can be discussed if it suits you.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="f4">Can you help with Microsoft 365?<span>+</span></button></h3>
+          <div class="accordion-panel" id="f4" role="region" hidden><p>Yes. Set-up, email, files and everyday questions are all part of the service.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="f5">Can you support a business that doesn't have an IT department?<span>+</span></button></h3>
+          <div class="accordion-panel" id="f5" role="region" hidden><p>Yes. That is exactly the situation most of our clients are in.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3 style="margin:0"><button class="accordion-btn" aria-expanded="false" aria-controls="f6">Do you work with trades outside construction?<span>+</span></button></h3>
+          <div class="accordion-panel" id="f6" role="region" hidden><p>Yes. The same plain, practical approach works for many kinds of trade and small business.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-dark">
+    <div class="container" style="text-align:center;">
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo-card"><img src="images/it4trades_logo_no_bg.png" alt="IT4Trades"></a>
+        <p>Practical IT support and consultancy for tradespeople, sole traders and construction businesses. Technology without the jargon.</p>
+        <p class="footer-tagline">Building Your IT, Brick by Brick.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul class="footer-list">
+          <li><a href="services.html">Everyday IT Support</a></li>
+          <li><a href="services.html">Microsoft 365 &amp; Business Tools</a></li>
+          <li><a href="services.html">Devices &amp; Workplace Setup</a></li>
+          <li><a href="services.html">Connectivity &amp; Practical IT</a></li>
+          <li><a href="services.html">Security &amp; Data Protection Basics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <ul class="footer-list">
+          <li><a data-linkedin href="#">Founder on LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 IT4Trades. All rights reserved.</p>
+      <p class="footer-credit">Designed by Sebastian Valentino @ IT4Trades in collaboration with KHC Group</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
