@@ -42,26 +42,40 @@
           <a href="contact.html" class="btn btn-outline">Talk to Sebastian</a>
         </div>
       </div>
-      <div class="card" aria-label="Digital foundation diagram">
+      <div class="card foundation-card">
         <p class="eyebrow">Digital Foundation</p>
-        <svg viewBox="0 0 400 260" role="img" aria-label="Diagram of connected IT nodes, with Devices highlighted">
-          <g stroke="#8FB3D9" stroke-width="2" fill="none">
-            <line x1="200" y1="130" x2="80" y2="50"/>
-            <line x1="200" y1="130" x2="320" y2="50"/>
-            <line x1="200" y1="130" x2="80" y2="210"/>
-            <line x1="200" y1="130" x2="320" y2="210"/>
-          </g>
-          <rect x="160" y="105" width="80" height="50" rx="4" fill="#B5493A"/>
-          <text x="200" y="135" fill="#fff" font-size="14" text-anchor="middle" font-family="Space Grotesk">Devices</text>
-          <rect x="30" y="30" width="100" height="40" rx="4" fill="#F4F7FA" stroke="#2B3335"/>
-          <text x="80" y="55" font-size="13" text-anchor="middle" fill="#2B3335">Connectivity</text>
-          <rect x="270" y="30" width="100" height="40" rx="4" fill="#F4F7FA" stroke="#2B3335"/>
-          <text x="320" y="55" font-size="13" text-anchor="middle" fill="#2B3335">Office</text>
-          <rect x="30" y="190" width="100" height="40" rx="4" fill="#F4F7FA" stroke="#2B3335"/>
-          <text x="80" y="215" font-size="13" text-anchor="middle" fill="#2B3335">Security</text>
-          <rect x="270" y="190" width="100" height="40" rx="4" fill="#F4F7FA" stroke="#2B3335"/>
-          <text x="320" y="215" font-size="13" text-anchor="middle" fill="#2B3335">Support</text>
-        </svg>
+        <div class="foundation-diagram" role="group" aria-label="Devices connect your connectivity, office, security, and support">
+          <svg class="foundation-connectors" viewBox="0 0 500 320" preserveAspectRatio="none" aria-hidden="true">
+            <path class="foundation-connector foundation-connector--connectivity" d="M 200 48 V 94 Q 200 112 218 126 L 232 140"/>
+            <path class="foundation-connector foundation-connector--office" d="M 300 48 V 94 Q 300 112 282 126 L 268 140"/>
+            <path class="foundation-connector foundation-connector--security" d="M 200 272 V 226 Q 200 208 218 194 L 232 180"/>
+            <path class="foundation-connector foundation-connector--support" d="M 300 272 V 226 Q 300 208 282 194 L 268 180"/>
+          </svg>
+          <div class="foundation-hub">
+            <span class="foundation-hub-label">Devices</span>
+            <span class="foundation-hub-caption">Ready for the job</span>
+          </div>
+          <div class="foundation-node foundation-node--connectivity">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a14 14 0 0 1 18 0M6.5 12.5a8.5 8.5 0 0 1 11 0M10 16a3.2 3.2 0 0 1 4 0M12 20h.01"/></svg>
+            <span><strong>Connectivity</strong><small>Wi-Fi that keeps up</small></span>
+          </div>
+          <div class="foundation-node foundation-node--office">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5l8-2 8 2v15M2 20h20M8 8h2m4 0h2M8 12h2m4 0h2M10 20v-4h4v4"/></svg>
+            <span><strong>Office</strong><small>Tools for the day</small></span>
+          </div>
+          <div class="foundation-node foundation-node--security">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span><strong>Security</strong><small>Protection you can trust</small></span>
+          </div>
+          <div class="foundation-node foundation-node--support">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13v-2a9 9 0 0 1 18 0v2M3 13h3v6H5a2 2 0 0 1-2-2v-4Zm18 0h-3v6h1a2 2 0 0 0 2-2v-4ZM18 19a6 6 0 0 1-6 3h-2"/></svg>
+            <span><strong>Support</strong><small>A real person, ready</small></span>
+          </div>
+        </div>
+        <div class="foundation-status">
+          <span class="foundation-status-dot" aria-hidden="true"></span>
+          <span>All systems protected</span>
+        </div>
       </div>
     </div>
   </section>
