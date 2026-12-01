@@ -8,6 +8,25 @@
   --white: #FFFFFF;
   --radius: 4px;
   --shadow: 0 2px 6px rgba(43, 51, 53, 0.18);
+  --price-payg-headline: "From £30/hour";
+  --price-payg-remote: "£30/hour, minimum charge of 30 minutes";
+  --price-payg-onsite: "£40/hour, minimum 1 hour, plus travel beyond 15 miles of Crawley";
+  --price-block-headline: "From £135";
+  --price-block-five: "£135 (£27/hour), valid for 6 months";
+  --price-block-ten: "£255 (£25.50/hour), valid for 12 months";
+  --price-monthly-headline: "From £49/month";
+  --price-monthly-solo: "£49/month";
+  --price-monthly-team: "£99/month";
+  --price-monthly-growing: "£199/month";
+  --price-monthly-large: "£7/device/month";
+  --price-monthly-licences: "Email licences not included: charged at Microsoft cost plus £2 per user per month admin fee";
+  --price-projects-headline: "Fixed prices";
+  --price-projects-device: "£15 per device, including accounts, essential software and basic security";
+  --price-projects-user: "£5 per user, including email account setup, training and documentation";
+  --price-projects-tenant: "from £75, covering the tenant, email domain and file set-up";
+  --price-projects-wifi: "£100, with any hardware quoted separately";
+  --price-projects-security: "£100, covering accounts, devices and backups";
+  --price-projects-hardware: "5% handling fee on the purchase price, with devices specified and sourced at the best available price";
 }
 
 * { box-sizing: border-box; }
@@ -52,6 +71,175 @@ section { padding: 4rem 0; }
   background-size: 32px 32px;
 }
 .hero-grid { display: grid; gap: 2.5rem; align-items: center; }
+
+.foundation-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(43, 51, 53, 0.1);
+  border-radius: 16px;
+  padding: clamp(1.1rem, 3vw, 1.75rem);
+  background:
+    radial-gradient(circle at 1px 1px, rgba(143, 179, 217, 0.22) 1px, transparent 1.5px) 0 0 / 18px 18px,
+    linear-gradient(145deg, #FFFFFF 8%, #F4F7FA 100%);
+  box-shadow: 0 18px 42px rgba(43, 51, 53, 0.12), 0 3px 10px rgba(43, 51, 53, 0.06);
+}
+.foundation-card > .eyebrow {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 0.25rem;
+  color: var(--charcoal);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+}
+.foundation-diagram {
+  position: relative;
+  height: 320px;
+  isolation: isolate;
+}
+.foundation-connectors {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.foundation-connector {
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 5 8;
+  animation: foundation-flow 2.2s linear infinite;
+  transition: stroke 180ms ease, stroke-width 180ms ease;
+}
+.foundation-hub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  display: flex;
+  width: 30.4%;
+  min-width: 132px;
+  height: 72px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 14px;
+  background: linear-gradient(145deg, var(--brick), var(--brick-dark));
+  box-shadow: 0 8px 18px rgba(149, 58, 46, 0.28);
+  color: var(--white);
+  transform: translate(-50%, -50%);
+}
+.foundation-hub::before {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(181, 73, 58, 0.25);
+  border-radius: 20px;
+  content: "";
+  inset: -9px;
+  animation: foundation-halo 3s ease-out infinite;
+}
+.foundation-hub-label {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.foundation-hub-caption {
+  margin-top: 0.25rem;
+  color: #FFFFFF;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+}
+.foundation-node {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  width: 38%;
+  min-height: 80px;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.8rem;
+  border: 1px solid #D5DEE6;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 4px 12px rgba(43, 51, 53, 0.07);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+.foundation-node:hover {
+  z-index: 2;
+  border-color: var(--brick);
+  box-shadow: 0 8px 18px rgba(43, 51, 53, 0.12);
+  transform: translateY(-3px);
+}
+.foundation-node--connectivity { top: 2.5%; left: 2%; }
+.foundation-node--office { top: 2.5%; right: 2%; }
+.foundation-node--security { bottom: 2.5%; left: 2%; }
+.foundation-node--support { right: 2%; bottom: 2.5%; }
+.foundation-node > svg {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  fill: none;
+  stroke: var(--brick);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+.foundation-node strong,
+.foundation-node small {
+  display: block;
+}
+.foundation-node strong {
+  color: var(--charcoal);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.25;
+}
+.foundation-node small {
+  margin-top: 0.2rem;
+  color: #53616A;
+  font-size: 0.69rem;
+  line-height: 1.35;
+}
+.foundation-diagram:has(.foundation-node--connectivity:hover) .foundation-connector--connectivity,
+.foundation-diagram:has(.foundation-node--office:hover) .foundation-connector--office,
+.foundation-diagram:has(.foundation-node--security:hover) .foundation-connector--security,
+.foundation-diagram:has(.foundation-node--support:hover) .foundation-connector--support {
+  stroke: var(--brick);
+  stroke-width: 3;
+}
+.foundation-status {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 0.3rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(43, 51, 53, 0.12);
+  color: #365747;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.foundation-status-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50%;
+  background: #2F8057;
+  box-shadow: 0 0 0 3px rgba(47, 128, 87, 0.12);
+}
+@keyframes foundation-flow {
+  to { stroke-dashoffset: -26; }
+}
+@keyframes foundation-halo {
+  0% { opacity: 0.6; transform: scale(0.96); }
+  70%, 100% { opacity: 0; transform: scale(1.12); }
+}
 
 .btn {
   display: inline-block;
@@ -284,7 +472,7 @@ input, select, textarea {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #6F8193;
+  color: var(--muted);
   margin-bottom: 0.5rem;
 }
 .recommended-label {
@@ -305,6 +493,44 @@ input, select, textarea {
   font-weight: 700;
   line-height: 1.1;
   margin: 0.25rem 0 1rem;
+}
+.pricing-copy::before {
+  content: var(--pricing-copy);
+}
+.pricing-tiers {
+  margin: 0 0 1rem;
+  padding: 0;
+  border-top: 1px solid #DDE4EA;
+  list-style: none;
+}
+.pricing-tier {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #DDE4EA;
+}
+.pricing-tier-details strong,
+.pricing-tier-details small {
+  display: block;
+}
+.pricing-tier-details strong {
+  color: var(--charcoal);
+  font-size: 0.88rem;
+}
+.pricing-tier-details small {
+  margin-top: 0.1rem;
+  color: #53616A;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+.pricing-tier-price {
+  max-width: 9rem;
+  color: var(--charcoal);
+  font-size: 0.8rem;
+  line-height: 1.35;
+  text-align: right;
 }
 .price-period {
   font-family: "Inter", "Manrope", system-ui, sans-serif;
@@ -384,6 +610,60 @@ input, select, textarea {
   .nav-cta { display: none; }
   h1 { font-size: 2rem; }
   section { padding: 3rem 0; }
+}
+
+@media (max-width: 520px) {
+  .pricing-tier {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 9rem);
+  }
+  .pricing-tier-price {
+    font-size: 0.74rem;
+  }
+  .foundation-diagram {
+    display: grid;
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .foundation-connectors { display: none; }
+  .foundation-hub {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 140px;
+    min-width: 0;
+    height: 68px;
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin: 0.5rem 0 0.35rem;
+    transform: none;
+  }
+  .foundation-node {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    width: auto;
+    min-height: 78px;
+    gap: 0.5rem;
+    padding: 0.65rem;
+  }
+  .foundation-node > svg {
+    width: 20px;
+    height: 20px;
+    flex-basis: 20px;
+  }
+  .foundation-node strong { font-size: 0.8rem; }
+  .foundation-node small { font-size: 0.64rem; }
+  .foundation-status { font-size: 0.62rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .foundation-connector,
+  .foundation-hub::before { animation: none; }
+  .foundation-node,
+  .foundation-connector { transition: none; }
 }
 
 .section-dark .good-to-know-heading {
