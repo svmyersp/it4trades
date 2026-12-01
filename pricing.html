@@ -45,10 +45,11 @@
         <article class="card pricing-card">
           <span class="pricing-eyebrow">OPTION 01</span>
           <h3>Pay as you go</h3>
-          <p class="price-large">From &pound;45<span class="price-period">/hour</span></p>
+          <p class="price-large pricing-copy" style="--pricing-copy: var(--price-payg-headline)"></p>
           <ul class="pricing-details">
-            <li><strong>Remote support:</strong> &pound;45/hour, minimum charge of 30 minutes</li>
-            <li><strong>On-site visit:</strong> &pound;60/hour, minimum 1 hour, plus travel beyond 15 miles of Crawley</li>
+            <li><strong>Remote support:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-payg-remote)"></span></li>
+            <li><strong>On-site visit:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-payg-onsite)"></span></li>
+            <li>Helpdesk ticketing included</li>
             <li><strong>Best for:</strong> sole traders and anyone with occasional problems</li>
           </ul>
           <a href="contact.html" class="btn pricing-action-btn">Talk about this</a>
@@ -57,10 +58,10 @@
         <article class="card pricing-card">
           <span class="pricing-eyebrow">OPTION 02</span>
           <h3>Block of hours</h3>
-          <p class="price-large">From &pound;200</p>
+          <p class="price-large pricing-copy" style="--pricing-copy: var(--price-block-headline)"></p>
           <ul class="pricing-details">
-            <li><strong>5 hours:</strong> &pound;200 (&pound;40/hour), valid for 6 months</li>
-            <li><strong>10 hours:</strong> &pound;380 (&pound;38/hour), valid for 12 months</li>
+            <li><strong>5 hours:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-block-five)"></span></li>
+            <li><strong>10 hours:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-block-ten)"></span></li>
             <li><strong>Best for:</strong> budgeting and a small discount</li>
           </ul>
           <a href="contact.html" class="btn pricing-action-btn">Talk about this</a>
@@ -69,13 +70,29 @@
         <article class="card pricing-card recommended">
           <span class="pricing-eyebrow">OPTION 03</span>
           <span class="recommended-label">Recommended</span>
-          <h3>Essentials monthly plan</h3>
-          <p class="price-large">&pound;49<span class="price-period">/month</span></p>
+          <h3>Monthly plans</h3>
+          <p class="price-large pricing-copy" style="--pricing-copy: var(--price-monthly-headline)"></p>
+          <ul class="pricing-tiers" aria-label="Monthly plan tiers">
+            <li class="pricing-tier">
+              <span class="pricing-tier-details"><strong>Solo</strong><small>Up to 3 devices, 1 person</small></span>
+              <strong class="pricing-tier-price pricing-copy" style="--pricing-copy: var(--price-monthly-solo)"></strong>
+            </li>
+            <li class="pricing-tier">
+              <span class="pricing-tier-details"><strong>Small team</strong><small>Up to 10 devices</small></span>
+              <strong class="pricing-tier-price pricing-copy" style="--pricing-copy: var(--price-monthly-team)"></strong>
+            </li>
+            <li class="pricing-tier">
+              <span class="pricing-tier-details"><strong>Growing firm</strong><small>Up to 25 devices</small></span>
+              <strong class="pricing-tier-price pricing-copy" style="--pricing-copy: var(--price-monthly-growing)"></strong>
+            </li>
+            <li class="pricing-tier">
+              <span class="pricing-tier-details"><strong>Large firm</strong><small>50+ devices, quoted per site</small></span>
+              <strong class="pricing-tier-price pricing-copy" style="--pricing-copy: var(--price-monthly-large)"></strong>
+            </li>
+          </ul>
           <ul class="pricing-details">
-            <li><strong>Coverage:</strong> per business, up to 3 devices and 1 email account set</li>
-            <li><strong>Includes:</strong> remote support, quarterly health check, password and account review, priority response</li>
-            <li><strong>Extra devices:</strong> &pound;10/month each</li>
-            <li><strong>Best for:</strong> small construction firms that want someone to call without worrying about the bill</li>
+            <li>Helpdesk ticketing, remote support, quarterly health check, password and account review, priority response</li>
+            <li class="pricing-copy" style="--pricing-copy: var(--price-monthly-licences)"></li>
           </ul>
           <a href="contact.html" class="btn pricing-action-btn">Talk about this</a>
         </article>
@@ -83,12 +100,14 @@
         <article class="card pricing-card">
           <span class="pricing-eyebrow">OPTION 04</span>
           <h3>One-off projects</h3>
-          <p class="price-large">Fixed prices</p>
+          <p class="price-large pricing-copy" style="--pricing-copy: var(--price-projects-headline)"></p>
           <ul class="pricing-details">
-            <li><strong>New device set-up:</strong> &pound;35 per device, including accounts, essential software and basic security</li>
-            <li><strong>Microsoft 365 email and file set-up:</strong> &pound;150 for up to 5 users</li>
-            <li><strong>Office Wi-Fi review and recommendations:</strong> &pound;120, with any hardware quoted separately</li>
-            <li><strong>Security basics review:</strong> &pound;180, covering accounts, devices and backups</li>
+            <li><strong>New device set-up:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-projects-device)"></span></li>
+            <li><strong>New user onboarding:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-projects-user)"></span></li>
+            <li><strong>Microsoft 365 tenant set-up:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-projects-tenant)"></span></li>
+            <li><strong>Office Wi-Fi review and recommendations:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-projects-wifi)"></span></li>
+            <li><strong>Security basics review:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-projects-security)"></span></li>
+            <li><strong>Hardware sourcing:</strong> <span class="pricing-copy" style="--pricing-copy: var(--price-projects-hardware)"></span></li>
           </ul>
           <a href="contact.html" class="btn pricing-action-btn">Talk about this</a>
         </article>
